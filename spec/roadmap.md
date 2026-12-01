@@ -49,7 +49,6 @@ Gate items that must close before bumping to `1.0.0`.
 ### Code Quality
 - [ ] **R45 - Review and refactor payload building for better testability**
 - [ ] **R46 - Consolidate error handling patterns across modules**
-- [ ] **R48 - Evaluate a TypeScript migration and record the decision**
 
 ### Performance
 - [ ] **R51 - Cache compiled templates if profiling shows a useful benefit**

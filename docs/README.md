@@ -9,5 +9,6 @@ These guides describe the extension as it is implemented. Start with the archite
 - [Extending Clip Styles](development/extending-clip-styles.md) - the complete change checklist for a new clipping mode.
 - [Troubleshooting](development/troubleshooting.md) - local development, browser, connection, extraction, and test diagnostics.
 - [Releasing](development/releasing.md) - cutting a version, the tag-triggered pipeline, and Chrome Web Store publication.
+- [TypeScript Migration Decision](development/typescript-migration-decision.md) - why the project stays on plain JS with JSDoc for now, and what would prompt revisiting it.
 
 For product decisions and outstanding work, see [spec/README.md](../spec/README.md) and [spec/roadmap.md](../spec/roadmap.md).
