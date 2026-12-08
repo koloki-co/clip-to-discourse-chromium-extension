@@ -28,7 +28,6 @@ Gate items that must close before bumping to `1.0.0`.
 ### User Experience
 
 #### Enhanced Selection Clipping
-- [ ] **R21 - Add a preset "Clip Selection" style with a selection-focused template**
 - [ ] **R22 - Support multiple selections or ranges**
 
 ### Platform Expansion
