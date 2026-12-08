@@ -17,6 +17,8 @@ git push --follow-tags origin main
 `commit-and-tag-version` bumps `package.json`, `package-lock.json`, and
 `manifest.json` together, so `npm run version:check` keeps passing.
 
+Keep the direct `conventional-changelog-conventionalcommits` version aligned with `commit-and-tag-version` so the preset loader can find a single installed copy. Run `npm run release:dry` after upgrading either package.
+
 Note that the version is below `1.0.0`, so `commit-and-tag-version` sets
 `preMajor` and a `feat` commit bumps the patch digit rather than the minor
 one. Pass `--release-as minor` explicitly if a release deserves a minor bump.
